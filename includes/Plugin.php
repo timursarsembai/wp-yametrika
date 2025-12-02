@@ -22,6 +22,7 @@ class Plugin {
         if (is_admin()) {
             $admin = new Admin\Settings();
             $dashboard = new Admin\Dashboard();
+            $reports = new Admin\Reports();
         }
         
         // Инициализация фронтенда (вставка счетчика)
