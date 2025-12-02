@@ -1,0 +1,152 @@
+/* Стили для виджета дашборда Яндекс.Метрика */
+
+.wp-yametrika-dashboard-stats {
+    padding: 10px 0;
+}
+
+.wp-yametrika-stats-period {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #646970;
+}
+
+.wp-yametrika-stats-period p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* Сетка статистики */
+.wp-yametrika-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.wp-yametrika-stat-box {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    background: #f6f7f7;
+    border-radius: 4px;
+    border: 1px solid #dcdcde;
+}
+
+.wp-yametrika-stat-box .stat-icon {
+    margin-right: 15px;
+    font-size: 32px;
+    color: #2271b1;
+}
+
+.wp-yametrika-stat-box .stat-icon .dashicons {
+    width: 32px;
+    height: 32px;
+    font-size: 32px;
+}
+
+.wp-yametrika-stat-box .stat-info {
+    flex: 1;
+}
+
+.wp-yametrika-stat-box .stat-value {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #1d2327;
+}
+
+.wp-yametrika-stat-box .stat-label {
+    font-size: 13px;
+    color: #646970;
+    margin-top: 4px;
+}
+
+/* Популярные страницы */
+.wp-yametrika-popular-pages {
+    margin: 20px 0;
+}
+
+.wp-yametrika-popular-pages h4 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1d2327;
+}
+
+.wp-yametrika-popular-pages table {
+    margin: 0;
+}
+
+.wp-yametrika-popular-pages .widefat thead th {
+    font-weight: 600;
+    background: #f6f7f7;
+}
+
+.wp-yametrika-popular-pages .widefat td {
+    padding: 8px 10px;
+}
+
+.wp-yametrika-popular-pages .widefat td a {
+    text-decoration: none;
+    color: #2271b1;
+}
+
+.wp-yametrika-popular-pages .widefat td a:hover {
+    color: #135e96;
+    text-decoration: underline;
+}
+
+/* Футер виджета */
+.wp-yametrika-footer {
+    text-align: center;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #dcdcde;
+}
+
+.wp-yametrika-footer .button {
+    display: inline-flex;
+    align-items: center;
+}
+
+.wp-yametrika-footer .dashicons {
+    font-size: 16px;
+}
+
+/* Состояние "не настроен" */
+.wp-yametrika-not-configured {
+    text-align: center;
+    padding: 20px;
+}
+
+.wp-yametrika-not-configured p {
+    margin: 0 0 15px 0;
+    color: #646970;
+}
+
+/* Ошибка */
+.wp-yametrika-error {
+    padding: 15px;
+    background: #fcf0f1;
+    border: 1px solid #d63638;
+    border-radius: 4px;
+}
+
+.wp-yametrika-error p {
+    margin: 0 0 10px 0;
+}
+
+.wp-yametrika-error p:last-child {
+    margin-bottom: 0;
+}
+
+/* Адаптивность */
+@media screen and (max-width: 782px) {
+    .wp-yametrika-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .wp-yametrika-stat-box .stat-value {
+        font-size: 20px;
+    }
+}

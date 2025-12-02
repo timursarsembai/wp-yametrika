@@ -1,0 +1,202 @@
+# Translation template for WP Yandex Metrika
+# Copyright (C) 2025
+# This file is distributed under the same license as the WP Yandex Metrika plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Yandex Metrika 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-02 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/Activator.php
+msgid "Для этого плагина требуется WordPress версии 5.0 или выше."
+msgstr ""
+
+msgid "Для этого плагина требуется PHP версии 7.4 или выше."
+msgstr ""
+
+#: includes/API/OAuth_Handler.php
+msgid "Ошибка безопасности. Попробуйте снова."
+msgstr ""
+
+msgid "Неизвестная ошибка авторизации"
+msgstr ""
+
+msgid "Код авторизации не получен"
+msgstr ""
+
+msgid "Требуется авторизация"
+msgstr ""
+
+msgid "Необходима повторная авторизация"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Яндекс.Метрика"
+msgstr ""
+
+msgid "Основные настройки"
+msgstr ""
+
+msgid "Client ID"
+msgstr ""
+
+msgid "Получите Client ID после регистрации приложения в Яндекс"
+msgstr ""
+
+msgid "Client Secret"
+msgstr ""
+
+msgid "Client Secret из настроек приложения Яндекс"
+msgstr ""
+
+msgid "Исключить администраторов"
+msgstr ""
+
+msgid "Не отслеживать посещения администраторов"
+msgstr ""
+
+msgid "Подключение к Яндекс.Метрике"
+msgstr ""
+
+msgid "Для начала работы необходимо авторизоваться через Яндекс и предоставить доступ к вашим счетчикам."
+msgstr ""
+
+msgid "Инструкция по настройке:"
+msgstr ""
+
+msgid "Перейдите на <a href=\"https://oauth.yandex.ru/client/new\" target=\"_blank\">страницу регистрации приложения Яндекс OAuth</a>"
+msgstr ""
+
+msgid "Создайте новое приложение с названием (например, \"WordPress Метрика\")"
+msgstr ""
+
+msgid "В разделе \"Платформы\" выберите \"Веб-сервисы\""
+msgstr ""
+
+msgid "Укажите Redirect URI: <code>%s</code>"
+msgstr ""
+
+msgid "В разделе \"Доступ\" выберите \"Яндекс.Метрика\" -> \"Получение статистики, чтение параметров своих и доверенных счетчиков\""
+msgstr ""
+
+msgid "Сохраните приложение и скопируйте Client ID и Client Secret"
+msgstr ""
+
+msgid "Введите их в поля ниже и нажмите \"Подключить\""
+msgstr ""
+
+msgid "Сохранить и продолжить"
+msgstr ""
+
+msgid "Подключить Яндекс.Метрику"
+msgstr ""
+
+msgid "✓ Вы успешно подключены к Яндекс.Метрике"
+msgstr ""
+
+msgid "Активный счетчик"
+msgstr ""
+
+msgid "Название:"
+msgstr ""
+
+msgid "ID счетчика:"
+msgstr ""
+
+msgid "Сайт:"
+msgstr ""
+
+msgid "Выбрать другой счетчик"
+msgstr ""
+
+msgid "Выберите счетчик"
+msgstr ""
+
+msgid "Найдено несколько счетчиков для вашего домена. Выберите нужный:"
+msgstr ""
+
+msgid "Не найдено счетчиков для домена <strong>%s</strong>. Выберите счетчик вручную:"
+msgstr ""
+
+msgid "Выбрать"
+msgstr ""
+
+msgid "Название"
+msgstr ""
+
+msgid "ID"
+msgstr ""
+
+msgid "(Рекомендуется)"
+msgstr ""
+
+msgid "Сохранить выбор"
+msgstr ""
+
+msgid "Отключить Яндекс.Метрику"
+msgstr ""
+
+msgid "Недостаточно прав"
+msgstr ""
+
+msgid "Счетчик не выбран"
+msgstr ""
+
+msgid "Авторизация успешно выполнена!"
+msgstr ""
+
+msgid "Яндекс.Метрика отключена"
+msgstr ""
+
+msgid "Счетчик успешно выбран и сохранен"
+msgstr ""
+
+msgid "Список счетчиков обновлен"
+msgstr ""
+
+#: includes/Admin/Dashboard.php
+msgid "Статистика Яндекс.Метрика"
+msgstr ""
+
+msgid "Яндекс.Метрика не настроена."
+msgstr ""
+
+msgid "Настроить"
+msgstr ""
+
+msgid "Ошибка при получении статистики:"
+msgstr ""
+
+msgid "Перейти к настройкам"
+msgstr ""
+
+msgid "Статистика за последние 7 дней"
+msgstr ""
+
+msgid "Визиты"
+msgstr ""
+
+msgid "Посетители"
+msgstr ""
+
+msgid "Просмотры"
+msgstr ""
+
+msgid "Отказы"
+msgstr ""
+
+msgid "Популярные страницы"
+msgstr ""
+
+msgid "Страница"
+msgstr ""
+
+msgid "Открыть полную статистику"
+msgstr ""
